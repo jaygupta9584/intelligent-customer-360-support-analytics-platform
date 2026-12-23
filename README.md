@@ -35,7 +35,6 @@ The objective is to create a unified customer data foundation that supports cust
 - Support customer-centric business insights.
 
 ---
-
 ## 🏗️ Data Architecture
 
 The project follows a Medallion Architecture approach.
